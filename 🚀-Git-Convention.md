@@ -50,6 +50,22 @@ hotfix/*  ---&gt;  main
 <p class="p2"><span class="Apple-tab-span">	</span>•<span class="Apple-tab-span">	</span>긴급 수정(<span class="s2">hotfix/*</span>)은 <span class="s2">main</span>에 즉시 반영 후, <span class="s2">develop</span>에도 병합</p>
 
 
+## **📌 5. 자주 발생하는 Git 브랜치 문제 해결**
 
+
+🔹 **작업 중인 브랜치를 잘못 생성했을 때**
+
+```
+git branch -m 잘못된브랜치이름 새로운브랜치이름
+```
+
+🔹 **브랜치 삭제 방법**
+
+```
+git branch -d feature/login  # 로컬 브랜치 삭제
+git push origin --delete feature/login  # 원격 브랜치 삭제
+```
+
+🔹 **PR을 병합하려고 하는데 충돌 발생**
 
 
