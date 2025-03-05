@@ -22,11 +22,11 @@ test| ✅ 테스트 코드 추가/수정
 chore| 🔧 기타 변경 (빌드, 설정 변경 등)
 
 **📌 커밋 메시지 예시**
-<pre><code>git commit -m &quot;feat: 로그인 기능 추가&quot;
-git commit -m &quot;fix: 로그인 버튼 클릭 오류 수정&quot;
-git commit -m &quot;docs: README 업데이트&quot;
-git commit -m &quot;refactor: API 호출 구조 개선&quot;
-git commit -m &quot;test: 회원가입 유닛 테스트 추가&quot;</code></pre>
+<pre><code>git commit -m &quot;feat:[#이슈번호] 로그인 기능 추가&quot;
+git commit -m &quot;fix:[#이슈번호] 로그인 버튼 클릭 오류 수정&quot;
+git commit -m &quot;docs:[#이슈번호] README 업데이트&quot;
+git commit -m &quot;refactor:[#이슈번호] API 호출 구조 개선&quot;
+git commit -m &quot;test:[#이슈번호] 회원가입 유닛 테스트 추가&quot;</code></pre>
 
 
 
