@@ -17,7 +17,7 @@ hotfix/* | 🚨 긴급 수정 브랜치 (예: hotfix/payment-bug)
 feat | ✨ 새로운 기능 추가
 fix | 🐛 버그 수정
 docs | 📝 문서 수정
-style | 🔨 코드 리팩토링 (기능 변경 없음)
+refactor | 🔨 코드 리팩토링 (기능 변경 없음)
 test| ✅ 테스트 코드 추가/수정
 chore| 🔧 기타 변경 (빌드, 설정 변경 등)
 
